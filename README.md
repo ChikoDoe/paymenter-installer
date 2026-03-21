@@ -29,25 +29,9 @@ Script bash untuk install [Paymenter](https://paymenter.org) secara otomatis —
 
 ### 1. Download script
 
-```bash
-curl -Lo install-paymenter.sh https://raw.githubusercontent.com/your-repo/install-paymenter.sh
-```
+```bash <(curl -sSL https://raw.githubusercontent.com/ChikoDoe/paymenter-installer/main/install-paymenter.sh)```
 
-> Atau upload manual ke VPS kamu.
-
-### 2. Beri izin eksekusi
-
-```bash
-chmod +x install-paymenter.sh
-```
-
-### 3. Jalankan sebagai root
-
-```bash
-sudo bash install-paymenter.sh
-```
-
-### 4. Ikuti prompt
+### 2. Ikuti prompt
 
 Script akan menanyakan:
 
